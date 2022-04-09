@@ -1,4 +1,3 @@
-# Tutorial: Create a Multiblock
 In this page, we will introduce how to create your own multiblock machine. 
 It mainly covers how to use mbd's visual editor, and how to use CT for more detailed setup see the **CT Section** (TODO).
 
