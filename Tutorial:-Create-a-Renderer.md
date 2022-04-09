@@ -1,5 +1,5 @@
 In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
-[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), `GregTech Model`, `Textured Particle`, and `GeckoLib Model`.
+[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), `Textured Particle`, and `GeckoLib Model`.
 MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see TODO for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
@@ -44,3 +44,13 @@ B3D models and OBJ models need to be saved in the `b3d` and `obj` folders. Make 
 ***
 
 ### BlockState Model
+
+`BlockState Model` render the model based on the model of an existing block. In fact, not only the static model, but if the specific block has **TESR**, it will also be rendered.
+
+Mbd allows you to drag with JEI to select a block (not in cheating mode), or select a block by typing the registery name and specify its meta value.
+
+![image](https://user-images.githubusercontent.com/18493855/162586236-9f41d181-7cdc-4103-b9a2-8352e0289d2d.png)
+
+***
+
+### GregTech Model
