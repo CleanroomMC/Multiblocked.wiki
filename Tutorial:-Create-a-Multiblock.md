@@ -57,5 +57,14 @@ Don't forget to save pattern after setting. Press Esc to discard the changes and
 
 S3: recipe map setup
 
+As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See TODO for more details about `RecipeMap` editor. Our setup is as follows:
 
+![image](https://user-images.githubusercontent.com/18493855/162578728-e280686a-28d5-4273-accb-c32074256ad4.png)
 
+---------------------
+
+![image](https://user-images.githubusercontent.com/18493855/162578818-124d3001-1673-4ac2-bb5b-18c3b3b1e5c5.png)
+
+F: finish
+
+You can view/copy the configuration of the multiblock here. Finally, don't forget to save the controller in (1) and press Esc to discard the changes.
