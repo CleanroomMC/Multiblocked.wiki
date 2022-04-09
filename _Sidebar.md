@@ -4,7 +4,7 @@
 <details>
   <summary>Tutorials</summary>
   
-  T1. [Create a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Multiblock)
+  - [Create a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Multiblock)
 
 </details>
 <details>
