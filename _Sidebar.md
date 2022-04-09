@@ -5,7 +5,9 @@
   <summary>Tutorials</summary>
   
   - [Create a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Multiblock)
-
+  - [Create a Renderer]()
+    + [Emissive Texture]()
+    + [Animation Models (Geckolib)]()
 </details>
 <details>
   <summary>CraftTweaker</summary>
