@@ -4,7 +4,7 @@
 <details>
   <summary>Version 1.12.2</summary>
   
-  ## Heading
-  1. [Tutorial: Create a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Multiblock)
+  ## Tutorial
+  1. [Create a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Multiblock)
 
 </details>
