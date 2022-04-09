@@ -1,0 +1,1 @@
+In this page, we will show you how to create a custom renderer.
