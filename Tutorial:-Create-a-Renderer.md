@@ -1,5 +1,5 @@
 In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
-`Java Model`, `BlockState Model`, `B3D Model`, `OBJ Model`, `GregTech Model`, `Textured Particle`, and `GeckoLib Model`.
+[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), `GregTech Model`, `Textured Particle`, and `GeckoLib Model`.
 MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see TODO for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
@@ -32,3 +32,15 @@ Clicking the `F` button to open a file selector:
 
 ![image](https://user-images.githubusercontent.com/18493855/162585340-573e9123-aeea-424e-9cae-d5227be3169c.png)
 
+***
+
+### B3D Model and OBJ Model
+
+B3D models and OBJ models need to be saved in the `b3d` and `obj` folders. Make sure your model names end with '.b3d' and '.obj'. Besides, the '.mtl' file of OBJ should be in the same directory as the '.obj' file.
+
+![image](https://user-images.githubusercontent.com/18493855/162585777-4d2fcbf8-24c3-4f5b-a687-6cb07bae5de6.png)
+
+
+***
+
+### BlockState Model
