@@ -15,8 +15,24 @@ Build the blueprint table in the world and put the blueprint into the container 
 ![image](https://user-images.githubusercontent.com/18493855/162575210-75cfda22-db37-432f-b46a-e50b3a43faeb.png)
 
 ### Step 3
-Right-click the controller to open the GUI -> controller block -> select the blueprint -> select a position and a facing as the controller block and its front facing -> click the button to open the visual editor.
+Right-click the controller to open the GUI -> controller block -> select the blueprint -> select a position and a facing as the controller block and its front facing (cant be the `up` or `down`) -> click the button to open the visual editor.
 
 ![image](https://user-images.githubusercontent.com/18493855/162575479-62ea9e32-f2d8-421e-b287-da5d013a892f.png)
 
 ### Step 4
+This is where you can set up all the details of the controller block, rendering, logic, recipe, and so on. Details are as follows:
+
+![image](https://user-images.githubusercontent.com/18493855/162576146-0d940a66-6f00-4253-a620-fcdbe17bb8b5.png)
+
+S1: basic set up
+
+1. `Registry Name`: controller's registry name is unique, be sure to set it first each time you create a new controller.
+2. `allowRotate`: whether the controller is allowed rotation, and the relative position of the multiblock determined by the controller's front facing. If disabled, the controller always faces north, and there is no orientation restriction for formed checking.
+3. `showInJei`: whether to display this block in JEI.
+4. `isOpaqueCube`: this is an **important** property!!!! If your model (renderer) is not **Opaque block** please do not check it, otherwise causing potential render problems. Check it for better performance (face culling, etc., although not as necessary) when you sure your model is complete full blocks.
+5. asfasef
+6. asfa
+7. 
+
+
+
