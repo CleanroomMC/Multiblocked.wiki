@@ -22,9 +22,9 @@ Right-click the controller to open the GUI -> controller block -> select the blu
 ### Step 4
 This is where you can set up all the details of the controller block, rendering, logic, recipe, and so on. Details are as follows:
 
-![image](https://user-images.githubusercontent.com/18493855/162576146-0d940a66-6f00-4253-a620-fcdbe17bb8b5.png)
-
 S1: basic setup
+
+![image](https://user-images.githubusercontent.com/18493855/162576146-0d940a66-6f00-4253-a620-fcdbe17bb8b5.png)
 
 1. `Registry Name`: controller's registry name is unique, be sure to set it first each time you create a new controller.
 2. `allowRotate`: whether the controller is allowed rotation, and the relative position of the multiblock determined by the controller's front facing. If disabled, the controller always faces north, and there is no orientation restriction for formed checking.
@@ -40,9 +40,9 @@ S1: basic setup
 
 ---------------------
 
-![image](https://user-images.githubusercontent.com/18493855/162577826-b2068293-a27b-4c9c-94c0-68fdab863720.png)
-
 S2: structure pattern setup
+
+![image](https://user-images.githubusercontent.com/18493855/162577826-b2068293-a27b-4c9c-94c0-68fdab863720.png)
 
 You can check the structure formed in (1). Details of the pattern can be set here, such as candidate blocks for each position, whether to use gregtech's slice extension structure, whether to disabled rendering of certain position after the structure is formed, and so on. This setting in (2) is somewhat complex, please refer to TODO. We don't do too much setup here, we just disable the rendering of the `Andesite` Block after the structure is formed. The Settings are as follows:
 
@@ -53,9 +53,9 @@ Don't forget to save pattern after setting. Press Esc to discard the changes and
 
 ---------------------
 
-![image](https://user-images.githubusercontent.com/18493855/162578333-cea75122-f8e6-45d2-8c60-c6bbb590e5ab.png)
-
 S3: recipe map setup
+
+![image](https://user-images.githubusercontent.com/18493855/162578333-cea75122-f8e6-45d2-8c60-c6bbb590e5ab.png)
 
 As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See TODO for more details about `RecipeMap` editor. Our setup is as follows:
 
@@ -63,8 +63,8 @@ As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by defaul
 
 ---------------------
 
-![image](https://user-images.githubusercontent.com/18493855/162578818-124d3001-1673-4ac2-bb5b-18c3b3b1e5c5.png)
-
 F: finish
+
+![image](https://user-images.githubusercontent.com/18493855/162578818-124d3001-1673-4ac2-bb5b-18c3b3b1e5c5.png)
 
 You can view/copy the configuration of the multiblock here. Finally, don't forget to save the controller in (1) and press Esc to discard the changes.
