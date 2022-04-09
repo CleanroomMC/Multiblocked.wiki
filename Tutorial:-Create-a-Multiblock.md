@@ -32,7 +32,7 @@ S1: basic setup
 4. `isOpaqueCube`: this is an **important** property!!!! If your model (renderer) is not **Opaque block** please do not check it, otherwise causing potential render problems. Check it for better performance (face culling, etc., although not as necessary) when you sure your model is complete full blocks.
 5. `needCatalyst`: If `false`, **automatic** formed checking. If `true`, player need to provide a **catalyst** and right-click the controller to trigger formed checking. You can set the catalyst by dragging items from JEI into `Catalyst`. (Please note that jeI is not in cheating mode)
 6. `consumeCatalyst`: If the catalyst is needed, whether to consume the catalyst (consume one).
-7. `baseRenderer`: unformed status renderer. Configure the renderer by clicking the Settings button (refer to TODO for more details).
+7. `baseRenderer`: unformed status renderer. Configure the renderer by clicking the Settings button (refer to [`renderer`](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Renderer) for more details).
 8. `formedRenderer`: formed status renderer.
 9. `workingRenderer`: working status renderer.
 
