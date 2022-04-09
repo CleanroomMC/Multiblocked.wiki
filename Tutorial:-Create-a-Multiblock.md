@@ -68,3 +68,12 @@ F: finish
 ![image](https://user-images.githubusercontent.com/18493855/162578818-124d3001-1673-4ac2-bb5b-18c3b3b1e5c5.png)
 
 You can view/copy the configuration of the multiblock here. Finally, don't forget to save the controller in (1) and press Esc to discard the changes.
+
+
+***
+
+### Step 5
+Don't forget to save everything. Now, lets restart the game and see what it goes.
+
+https://user-images.githubusercontent.com/18493855/162580301-48b494a3-2f73-40b4-8405-9bee6b1be5a4.mp4
+
