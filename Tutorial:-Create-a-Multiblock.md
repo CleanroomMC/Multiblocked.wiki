@@ -1,7 +1,7 @@
 In this page, we will introduce how to create your own multiblock machine. 
 It mainly covers how to use mbd's visual editor, and how to use CT for more detailed setup see the **CT Section** (TODO).
 
-Let's try to make an electrolytic machine and input energy (EU) to electrolyse water(H2O) into hydrogen (H2) and oxygen (O2)
+Let's try to make an electrolytic machine to electrolyse water(H2O) into hydrogen (H2) and oxygen (O2)
 ***
 ### Step 1
 First place the machine's general appearance, and use the blueprint right click to select an area.
@@ -59,7 +59,7 @@ S3: recipe map setup
 
 As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See TODO for more details about `RecipeMap` editor. Our setup is as follows:
 
-![image](https://user-images.githubusercontent.com/18493855/162578728-e280686a-28d5-4273-accb-c32074256ad4.png)
+![image](https://user-images.githubusercontent.com/18493855/162579545-8d3f26e6-5b10-4bc0-b882-bc45fbdef612.png)
 
 ---------------------
 
