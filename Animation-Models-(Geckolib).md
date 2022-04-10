@@ -25,7 +25,7 @@ There is no need to make animations for all `status`, and if the animation is mi
 ### The custom status
 
 Users can customize logic through CT scripts to set custom status. See TODO for more information.
-Ensure that `status` is set on the server:
+Ensure that `status` is set on the **server side**:
 ```java
 import mods.multiblocked.tile.Component;
 //...
