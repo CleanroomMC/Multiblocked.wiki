@@ -32,7 +32,7 @@ S1: basic setup
 4. `isOpaqueCube`: this is an **important** property!!!! If your model (renderer) is not **Opaque block** please do not check it, otherwise causing potential render problems. Check it for better performance (face culling, etc., although not as necessary) when you sure your model is complete full blocks.
 5. `needCatalyst`: If `false`, **automatic** formed checking. If `true`, player need to provide a **catalyst** and right-click the controller to trigger formed checking. You can set the catalyst by dragging items from JEI into `Catalyst`. (Please note that jeI is not in cheating mode)
 6. `consumeCatalyst`: If the catalyst is needed, whether to consume the catalyst (consume one).
-7. `baseRenderer`: unformed status renderer. Configure the renderer by clicking the Settings button (refer to [`renderer`](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Create-a-Renderer) for more details).
+7. `baseRenderer`: unformed status renderer. Configure the renderer by clicking the Settings button (refer to [`renderer`](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Renderer) for more details).
 8. `formedRenderer`: formed status renderer.
 9. `workingRenderer`: working status renderer.
 
@@ -57,7 +57,7 @@ S3: recipe map setup
 
 ![image](https://user-images.githubusercontent.com/18493855/162578333-cea75122-f8e6-45d2-8c60-c6bbb590e5ab.png)
 
-As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/RecipeMap) for more details about `RecipeMap` editor. Our setup is as follows:
+As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-RecipeMap) for more details about `RecipeMap` editor. Our setup is as follows:
 
 ![image](https://user-images.githubusercontent.com/18493855/162579545-8d3f26e6-5b10-4bc0-b882-bc45fbdef612.png)
 
