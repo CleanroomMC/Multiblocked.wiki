@@ -45,7 +45,7 @@ S2: structure pattern setup
 
 ![image](https://user-images.githubusercontent.com/18493855/162577826-b2068293-a27b-4c9c-94c0-68fdab863720.png)
 
-You can check the structure formed in (1). Details of the pattern can be set here, such as candidate blocks for each position, whether to use gregtech's slice extension structure, whether to disabled rendering of certain position after the structure is formed, and so on. This setting in (2) is somewhat complex, please refer to TODO. We don't do too much setup here, we just disable the rendering of the `Andesite` Block after the structure is formed. The Settings are as follows:
+You can check the structure formed in (1). Details of the pattern can be set here, such as candidate blocks for each position, whether to use gregtech's slice extension structure, whether to disabled rendering of certain position after the structure is formed, and so on. This setting in (2) is somewhat complex, please refer to [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Pattern). We don't do too much setup here, we just disable the rendering of the `Andesite` Block after the structure is formed. The Settings are as follows:
 
 ![image](https://user-images.githubusercontent.com/18493855/162578168-c208a190-5c06-4fc6-9e87-f1248cf3adb5.png)
 ![image](https://user-images.githubusercontent.com/18493855/162578192-b7914adf-a334-4f12-a842-a55178c8fbc2.png)
