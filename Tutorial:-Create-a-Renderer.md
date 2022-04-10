@@ -1,5 +1,5 @@
 In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
-[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), `Textured Particle`, and `GeckoLib Model`.
+[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and `GeckoLib Model`.
 MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see TODO for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
@@ -54,3 +54,16 @@ Mbd allows you to drag with JEI to select a block (not in cheating mode), or sel
 ***
 
 ### GregTech Model
+
+`GregTech Model` renders blocks in Gregtech style. 
+
+![image](https://user-images.githubusercontent.com/18493855/162602314-81ae7db1-a93e-44d5-a5cd-c94608610d1d.png)
+
+1. base texture: `base` texture will be applied to all facings.
+2. overlay textures: can set the `front`, `back`, `left`, `right`, `up`, and `down` of the overlay texture.
+3. When the multi formed, if its true and the controller also uses the `GregTech Model`, it will change the base texture to the controller’s base texture.
+
+***
+
+### Textured Particle
+
