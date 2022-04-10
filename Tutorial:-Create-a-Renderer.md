@@ -1,5 +1,5 @@
 In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
-[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and `GeckoLib Model`.
+[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and [`GeckoLib Model`](#geckolib-model).
 MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see TODO for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
@@ -78,3 +78,22 @@ Mbd allows you to drag with JEI to select a block (not in cheating mode), or sel
 5. `Scale`: particle scale (from 0 to 100).
 6. `Light`: lighting map (-1: follow the environment, 0-15: lighting).
 7. `Render Range`: render range (do not render if out of eye range, -1: always render), unit: m.
+
+***
+
+### GeckoLib Model
+
+`GeckoLib Model` is available when the `GeokoLib` mod is installed, can be used to render bedrock animation models, etc. See [GeokoLib Wiki](https://github.com/bernie-g/geckolib/wiki/Getting-Started) and Blockbench for how to create an animated model. 
+
+Please save your `xxx.geo.json` file in the `geo` folder(".minecrafft/config/multiblocked/assets/multiblocked/geo"), 
+
+`xxx.animation.json` file in the `animations` folder(".minecrafft/config/multiblocked/assets/multiblocked/animations"), 
+
+`xxx.png` file in the `textuers` folder(".minecrafft/config/multiblocked/assets/multiblocked/textuers"),
+
+![image](https://user-images.githubusercontent.com/18493855/162604062-6da2310d-30a0-403c-b007-eb8e8ac2c906.png)
+
+1. F: slelect a model file via a file selector.
+2. `isGlobal`: whether global rendering is required. Do it if your model is large enough.
+
+Mbd allows you to control the animation currently rendered, see TODO for more information.
