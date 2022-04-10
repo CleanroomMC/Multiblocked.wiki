@@ -1,1 +1,32 @@
-d
+Multiblocked allows you to set emissive texture and to set the render layer.
+
+***
+
+### Emissive
+
+Similar to CTM, you only need to add a mcmeta file for the texture that you want to have the emissive effect.
+
+```json
+{
+    "multiblocked": {
+        "emissive": true
+    }
+}
+
+```
+
+***
+
+### RenderLayer
+
+Similar to CTM, you only need to add a mcmeta file for the texture that you want to have the emissive effect.
+Emissive is easy to understand. What's the use of rende layer? When the model contains both opaque and translucent cubes, should render the translucent cubes in the `TRANSLUCENT` layer. 
+
+```json
+{
+    "multiblocked": {
+        "layer": "TRANSLUCENT"
+    }
+}
+
+```
