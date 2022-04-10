@@ -9,6 +9,8 @@
     + [Emissive Texture and Custom Layer](https://github.com/CleanroomMC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
     + [Animation Models (Geckolib)](https://github.com/CleanroomMC/Multiblocked/wiki/Animation-Models-(Geckolib))
   - [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-RecipeMap)
+  - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Pattern)
+
 </details>
 <details>
   <summary>CraftTweaker</summary>
