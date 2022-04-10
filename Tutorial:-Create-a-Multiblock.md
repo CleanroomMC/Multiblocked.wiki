@@ -1,5 +1,6 @@
 In this page, we will introduce how to create your own multiblock machine. 
 It mainly covers how to use mbd's visual editor. How to use CT for more detailed setup see the **CT Section** (TODO).
+All controller(multiblock) definitions will be saved in the folder(".minecrafft/config/multiblocked/definition/controller").
 
 Let's try to make an electrolytic machine to electrolyse water(H2O) into hydrogen (H2) and oxygen (O2)
 ***
