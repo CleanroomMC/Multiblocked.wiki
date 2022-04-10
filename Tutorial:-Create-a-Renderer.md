@@ -96,4 +96,4 @@ Please save your `xxx.geo.json` file in the `geo` folder(".minecrafft/config/mul
 1. F: slelect a model file via a file selector.
 2. `isGlobal`: whether global rendering is required. Do it if your model is large enough.
 
-Mbd allows you to control the animation currently rendered, see TODO for more information.
+Mbd allows you to control the animation currently rendered, see [Animation Models (Geckolib)](https://github.com/CleanroomMC/Multiblocked/wiki/Animation-Models-(Geckolib)) for more information.
