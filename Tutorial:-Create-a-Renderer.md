@@ -1,6 +1,6 @@
 In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
 [`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and [`GeckoLib Model`](#geckolib-model).
-MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see TODO for details.
+MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see [Emissive Texture and Custom Layer](https://github.com/CleanroomMC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer) for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
 
