@@ -1,4 +1,4 @@
-Multiblocked allows you to set emissive texture and to set the render layer. For an animated model of Geckolib, see TODO page.
+Multiblocked allows you to set emissive texture and to set the multi-layer. For an animated model of Geckolib, see TODO page.
 
 ***
 
