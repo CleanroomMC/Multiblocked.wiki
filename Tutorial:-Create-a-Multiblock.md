@@ -57,7 +57,7 @@ S3: recipe map setup
 
 ![image](https://user-images.githubusercontent.com/18493855/162578333-cea75122-f8e6-45d2-8c60-c6bbb590e5ab.png)
 
-As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See TODO for more details about `RecipeMap` editor. Our setup is as follows:
+As shown in (1), an `empty` `RecipeMap` (built-in `RecipeMap`) is used by default. Press the button (2) to create a new `RecipeMap`. See [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/RecipeMap) for more details about `RecipeMap` editor. Our setup is as follows:
 
 ![image](https://user-images.githubusercontent.com/18493855/162579545-8d3f26e6-5b10-4bc0-b882-bc45fbdef612.png)
 
