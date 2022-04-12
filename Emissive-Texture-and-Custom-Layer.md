@@ -19,7 +19,7 @@ Similar to CTM, you only need to add a mcmeta file for the texture that you want
 
 ### RenderLayer
 
-Similar to CTM, you only need to add a mcmeta file for the texture that you want to have the emissive effect.
+Similar to CTM, you only need to add a mcmeta file for the texture that you want to render in a specific layer.
 Emissive is easy to understand. What's the use of rende layer? When the model contains both opaque and translucent cubes, should render the translucent cubes in the `TRANSLUCENT` layer. 
 
 ```json
