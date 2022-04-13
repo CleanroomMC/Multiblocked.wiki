@@ -22,5 +22,7 @@
 </details>
 <details>
   <summary>Demos</summary>
-  - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Examples)
+
+  - [Examples](https://github.com/CleanroomMC/Multiblocked/wiki/Examples)
+
 </details>
