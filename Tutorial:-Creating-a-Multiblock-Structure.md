@@ -13,7 +13,7 @@ First place down your multiblock's structure, and use the **Blueprint** right cl
 ![image](https://user-images.githubusercontent.com/18493855/162574677-743e5cb1-45f9-424f-843d-b2a99eacfbe6.png)
 
 ### Step 2
-Place the **Blueprint Table** down and insert the **Blueprint** into the table. The **Blueprint Table** is the core of MBD, you can configure nearly everything about your multiblocks through this multiblock. For how to build it, you can refer via **JEI** or use **Builder** to right-click on the controller for automatic building.
+Place the **Blueprint Table** down and insert the **Blueprint** into the table by simply adding the blueprint to the **Blueprint Table**'s drawer. The **Blueprint Table** is the core of MBD, you can configure nearly everything about your multiblocks through this multiblock. For how to build it, you can refer via **JEI** or use **Builder** to right-click on the controller for automatic building.
 
 ![image](https://user-images.githubusercontent.com/18493855/162575210-75cfda22-db37-432f-b46a-e50b3a43faeb.png)
 
