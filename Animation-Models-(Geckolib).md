@@ -12,6 +12,7 @@ By default there are three built-in `status` of the mbd block: `unformed`, `idle
 1. **"unformed"**: when the multiblock unformed.
 2. **"idle"**: formed but is idle.
 3. **"working"**: formed and is working.
+4. **"suspend"**: suspend while during working.
 
 ### Prepare animation file
 
