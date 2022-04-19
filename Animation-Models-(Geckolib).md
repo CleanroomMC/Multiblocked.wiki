@@ -7,7 +7,7 @@ This page describes how to set up the animation currently executed. Also, mbd ex
 ### Status
 
 Mbd's blocks will maintain a `status` value that the renderer can use it to determine which animation is being used.
-By default there are three built-in `status` of the mbd block: `unformed`, `idle`, `working`.
+By default there are three built-in `status` of the mbd block: `unformed`, `idle`, `working`, `suspend`.
 
 1. **"unformed"**: when the multiblock unformed.
 2. **"idle"**: formed but is idle.
