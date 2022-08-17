@@ -26,4 +26,5 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [Examples](https://github.com/CleanroomMC/Multiblocked/wiki/Examples)
 
 **Links**
+  - [中文WIKI，如果你苦于英语阅读](https://github.com/mczph/Multiblocked-Wiki-zh_cn/wiki) --- by [mczph](https://github.com/mczph)
   - [中文入门教程，如果你苦于英语阅读](https://www.mcmod.cn/post/2300.html) --- by [星雨](https://center.mcmod.cn/218041)
