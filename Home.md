@@ -19,6 +19,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial-Pattern)
 
 **CraftTweaker**
+  - [RecipeBuilder](https://github.com/CleanroomMC/Multiblocked/wiki/CraftTweaker-RecipeBuilder)
 
 **Java Addon**
 

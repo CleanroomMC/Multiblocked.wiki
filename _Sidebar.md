@@ -14,6 +14,8 @@
 </details>
 <details>
   <summary>CraftTweaker</summary>
+  
+  - [RecipeBuilder](https://github.com/CleanroomMC/Multiblocked/wiki/CraftTweaker-RecipeBuilder)
 
 </details>
 <details>
