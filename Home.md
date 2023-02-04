@@ -11,12 +11,12 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
  2. [Installation](https://github.com/CleanroomMC/Multiblocked/wiki/Installation)
 
 **Tutorials**
-  - [Creating a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Creating-a-Multiblock-Structure)
-  - [Renderer](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Renderer)
+  - [Creating a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial-Creating-a-Multiblock-Structure)
+  - [Renderer](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial-Renderer)
     + [Emissive Texture and Custom Layer](https://github.com/CleanroomMC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
     + [Animation Models (Geckolib)](https://github.com/CleanroomMC/Multiblocked/wiki/Animation-Models-(Geckolib))
-  - [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-RecipeMap)
-  - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Pattern)
+  - [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial-RecipeMap)
+  - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial-Pattern)
 
 **CraftTweaker**
 
