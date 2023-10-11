@@ -154,6 +154,12 @@ inputStarlight(int starlight, @Optional String constellation)
 outputStarlight(int starlight, @Optional String constellation)
 inputStarlight(float chance, int starlight, @Optional String constellation)
 outputStarlight(float chance, int starlight, @Optional String constellation)
+
+// Mystical Mechanics Mechanical Power
+// Output is not available
+// Chance is pretty much useless for this because of how mechanical power functions. Typically you should use perTick with this.
+inputMystMechPower(double minimumPower)
+inputMystMechPower(float chance, double minimumPower)
 ```
 
 ### IO Properties
