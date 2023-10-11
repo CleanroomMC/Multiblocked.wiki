@@ -203,6 +203,7 @@ Adds custom extra data to the recipe.
 These methods below are used to add extra condition to the recipe.
 
 ```java
+block(IBlockState state, int count)
 dimension(String dimension, boolean reverse)
 dimension(String dimension)
 // ResourceLocation is not exposed to ZS
