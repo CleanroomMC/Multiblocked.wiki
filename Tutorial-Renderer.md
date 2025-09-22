@@ -71,7 +71,7 @@ Mbd allows you to drag with JEI to select a block (not in cheating mode), or sel
 
 ![image](https://user-images.githubusercontent.com/18493855/162602581-e5700858-f4d7-429c-a8c7-dd98b24712d4.png)
 
-1. F: slelect a texture/shader file via a file selector.
+1. F: select a texture (file must be of .png extension) or a shader file (file must be of .frag extension) via the file selector.
 2. `isShader`: using the shader file.
 3. `isAddBlend`: set opengl blend mode addition. It has many uses, and you can try checking it to see what effect it has. For example, if your shader's background color is black instead of transparent.
 4. `isBackLayer`: If true, render at `pass == 0` layer (opaque particles). If false, render at `pass == 1` layer (translucent particles).
